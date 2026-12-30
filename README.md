@@ -33,10 +33,6 @@
 </p>
 
 <p align="center">
-  <a href="docs/drive-gallery.md"><img width="520" src="https://hoi4factory.app/img/comfy-portraits.webp" alt="Four finished HOI4 portraits showing different poses, lighting and facial features"></a>
-</p>
-
-<p align="center">
   The same workflows open locally and on RunPod. RunPod defaults to FP8. The Windows installer detects your GPU and recommends a model. You can also select GGUF or full BF16 manually.
 </p>
 
