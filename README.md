@@ -1,8 +1,7 @@
 <h1 align="center">HOI4 Portraits for ComfyUI</h1>
 
 <p align="center">
-  Turn photographs into painted <em>Hearts of Iron IV</em> leader portraits with FLUX.2 Klein 9B and the 2500-step HOI4 style LoRA.<br>
-  Each workflow saves a 156 × 210 DDS file for your mod’s <code>gfx/leaders/TAG/</code> folder.
+  ComfyUI workflows for turning photos into <em>Hearts of Iron IV</em> portraits.
 </p>
 
 <p align="center">
@@ -72,6 +71,8 @@ See the [complete before-and-after gallery](docs/drive-gallery.md) for all of th
 </p>
 
 ## Four workflows
+
+Each workflow saves a 156 × 210 DDS file for your mod’s `gfx/leaders/TAG/` folder.
 
 | Workflow | Best for | What it runs |
 | --- | --- | --- |
