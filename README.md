@@ -1,34 +1,69 @@
-# HOI4 portraits with FLUX.2 Klein 9B
+<h1 align="center">HOI4 Portraits for ComfyUI</h1>
 
-Turn a photograph into a painted Hearts of Iron IV leader portrait with ComfyUI, FLUX.2 Klein 9B and the 2500-step HOI4 style LoRA.
+<p align="center">
+  Turn photographs into painted <em>Hearts of Iron IV</em> leader portraits with FLUX.2 Klein 9B and the 2500-step HOI4 style LoRA.<br>
+  Each workflow saves a 156 × 210 DDS file for your mod’s <code>gfx/leaders/TAG/</code> folder.
+</p>
 
 <p align="center">
   <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
 </p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![LoRA](https://img.shields.io/badge/Hugging%20Face-FLUX.2%20Klein%209B%20LoRA-ffd21e)](https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white)](https://discord.gg/rAXesGcT2t) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/hoopsmccann) [![YouTube](https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white)](https://www.youtube.com/@ChaosRedux) [![Issues](https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white)](https://github.com/hoopsmc/comfyui-hoi4-portraits/issues)
+<p align="center">
+  <a href="https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hoopsmc/comfyui-hoi4-portraits?label=Release&logo=github&color=2ea44f"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora"><img alt="FLUX.2 Klein 9B LoRA on Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-LoRA-ffd21e"></a>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
+  <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white"></a>
+  <a href="https://github.com/hoopsmc/comfyui-hoi4-portraits/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="#fastest-start">Install locally or on RunPod</a> ·
+  <a href="https://hoi4factory.app/wiki/tools/portraits">Choose a workflow</a> ·
+  <a href="#portrait-results">Results</a> ·
+  <a href="#hoi4-factory-tools">Compare tools</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=t4cwY4u5UUU"><img src="https://i.ytimg.com/vi/t4cwY4u5UUU/maxresdefault.jpg" width="100%" alt="HOI4 portrait workflow tutorial for ComfyUI on YouTube"></a>
+</p>
 
 <p align="center">
   <a href="docs/drive-gallery.md"><img width="520" src="https://hoi4factory.app/img/comfy-portraits.webp" alt="Four finished HOI4 portraits showing different poses, lighting and facial features"></a>
 </p>
 
-[Watch the workflow tutorial](https://www.youtube.com/watch?v=t4cwY4u5UUU) · [Choose a workflow](https://hoi4factory.app/wiki/tools/portraits) · [Install locally or on RunPod](#fastest-start)
-
-The same workflows open locally and on RunPod. RunPod defaults to FP8, while the Windows installer uses GPU detection to recommend a suitable model; GGUF and full BF16 remain available as manual selections. Every workflow saves **HOI4-ready 156×210 DDS files** for a mod's `gfx/leaders/TAG/` folder.
+<p align="center">
+  The same workflows open locally and on RunPod. RunPod defaults to FP8. The Windows installer detects your GPU and recommends a model. You can also select GGUF or full BF16 manually.
+</p>
 
 ## Portrait results
 
 Each comparison shows the original portrait, the restored portrait, and the final HOI4-style result.
 
-![Source portrait before restoration and after HOI4 styling](docs/assets/showcase/source-before-after.png)
+<p align="center">
+  <a href="docs/assets/showcase/source-before-after.png"><img src="docs/assets/showcase/source-before-after.png" alt="Source portrait before restoration and after HOI4 styling"></a>
+</p>
 
-![W. T. Cosgrave source, restored, and HOI4 portrait](docs/assets/showcase/wt-cosgrave-before-after.png)
+<p align="center">
+  <a href="docs/assets/showcase/wt-cosgrave-before-after.png"><img src="docs/assets/showcase/wt-cosgrave-before-after.png" alt="W. T. Cosgrave source, restored, and HOI4 portrait"></a>
+</p>
 
-![Douglas Hyde source, restored, and HOI4 portrait](docs/assets/showcase/douglas-hyde-before-after.png)
+<p align="center">
+  <a href="docs/assets/showcase/douglas-hyde-before-after.png"><img src="docs/assets/showcase/douglas-hyde-before-after.png" alt="Douglas Hyde source, restored, and HOI4 portrait"></a>
+</p>
 
-![Éamon de Valera source, restored, and HOI4 portrait](docs/assets/showcase/eamon-de-valera-before-after.png)
+<p align="center">
+  <a href="docs/assets/showcase/eamon-de-valera-before-after.png"><img src="docs/assets/showcase/eamon-de-valera-before-after.png" alt="Éamon de Valera source, restored, and HOI4 portrait"></a>
+</p>
 
-![Seán Lemass source, restored, and HOI4 portrait](docs/assets/showcase/sean-lemass-before-after.png)
+<p align="center">
+  <a href="docs/assets/showcase/sean-lemass-before-after.png"><img src="docs/assets/showcase/sean-lemass-before-after.png" alt="Seán Lemass source, restored, and HOI4 portrait"></a>
+</p>
 
 See the [complete before-and-after gallery](docs/drive-gallery.md) for all of the image examples.
 
@@ -183,7 +218,9 @@ Seeds can change the look of a candidate even when the prompt and settings stay 
 
 The source workflow starts with fixed seeds `757254001619850`, `629907966167866`, and `42` for its three candidates. The batch workflow starts with fixed seed `757254001619850`. To vary results, change **Control after generate** from **fixed** to **randomize**, **increment**, or **decrement**. Text-to-image remains randomized by default.
 
-![Seed comparison across repeated portrait examples](docs/assets/showcase/seed-comparison.png)
+<p align="center">
+  <a href="docs/assets/showcase/seed-comparison.png"><img src="docs/assets/showcase/seed-comparison.png" alt="Seed comparison across repeated portrait examples"></a>
+</p>
 
 ## Guides
 
