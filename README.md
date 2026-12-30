@@ -1,10 +1,18 @@
 # HOI4 portraits with FLUX.2 Klein 9B
 
-[![Website](https://img.shields.io/badge/Website-hoi4factory.app-1f6feb)](https://hoi4factory.app) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![LoRA](https://img.shields.io/badge/Hugging%20Face-FLUX.2%20Klein%209B%20LoRA-ffd21e)](https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white)](https://discord.gg/rAXesGcT2t) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/hoopsmccann)
+Turn a photograph into a painted Hearts of Iron IV leader portrait with ComfyUI, FLUX.2 Klein 9B and the 2500-step HOI4 style LoRA.
 
-**[Watch the full video tutorial on how to use the workflow](https://www.youtube.com/watch?v=t4cwY4u5UUU).**
+<p align="center">
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+</p>
 
-Create Hearts of Iron IV-style leader portraits with ComfyUI, FLUX.2 Klein 9B, and the project's 2500-step HOI4 style LoRA.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![LoRA](https://img.shields.io/badge/Hugging%20Face-FLUX.2%20Klein%209B%20LoRA-ffd21e)](https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora) [![Discord](https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white)](https://discord.gg/rAXesGcT2t) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/hoopsmccann)
+
+<p align="center">
+  <a href="docs/drive-gallery.md"><img width="520" src="https://hoi4factory.app/img/comfy-portraits.webp" alt="Four finished HOI4 portraits showing different poses, lighting and facial features"></a>
+</p>
+
+[Watch the workflow tutorial](https://www.youtube.com/watch?v=t4cwY4u5UUU) · [Choose a workflow](https://hoi4factory.app/wiki/tools/portraits) · [Install locally or on RunPod](#fastest-start)
 
 The same workflows open locally and on RunPod. RunPod defaults to FP8, while the Windows installer uses GPU detection to recommend a suitable model; GGUF and full BF16 remain available as manual selections. Every workflow saves **HOI4-ready 156×210 DDS files** for a mod's `gfx/leaders/TAG/` folder.
 
@@ -28,10 +36,10 @@ See the [complete before-and-after gallery](docs/drive-gallery.md) for all of th
 
 | Workflow | Best for | What it runs |
 | --- | --- | --- |
-| [`hoi4_portrait_source.json`](workflows/hoi4_portrait_source.json) | Identity-preserving portrait from a photo | RealESRGAN → Adonis Base + Post restoration → **three** HOI4 LoRA candidates |
-| [`hoi4_portrait_text_to_image.json`](workflows/hoi4_portrait_text_to_image.json) | Fictional portrait without a photo | One HOI4 LoRA generation from a text prompt |
-| [`hoi4_portrait_batch.json`](workflows/hoi4_portrait_batch.json) | Many photos at once | Processes every input one by one, with configurable candidates and optional background replacement |
-| [`hoi4_portrait_processing_only.json`](workflows/hoi4_portrait_processing_only.json) | Clean a source photo before styling | Crop → RealESRGAN → Adonis Base + Post restoration, no style LoRA |
+| [Source portrait](workflows/hoi4_portrait_source.json) | Identity-preserving portrait from a photo | RealESRGAN → Adonis Base + Post restoration → **three** HOI4 LoRA candidates |
+| [Text to image](workflows/hoi4_portrait_text_to_image.json) | Fictional portrait without a photo | One HOI4 LoRA generation from a text prompt |
+| [Batch](workflows/hoi4_portrait_batch.json) | Many photos at once | Processes every input one by one, with configurable candidates and optional background replacement |
+| [Processing only](workflows/hoi4_portrait_processing_only.json) | Clean a source photo before styling | Crop → RealESRGAN → Adonis Base + Post restoration, no style LoRA |
 
 See the [output layout reference](docs/output-layout.md) for folders, filenames, image sizes, and HOI4 DDS details.
 
@@ -57,8 +65,6 @@ The [latest release](https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/
 - a **RunPod runtime archive** whose command defaults to FP8 and accepts `--variant full|fp8|gguf` plus `--gguf-quants`.
 
 ## Fastest start
-
-Downloads and docs for all HOI4 Factory tools are on [hoi4factory.app](https://hoi4factory.app) ([docs.hoi4factory.app](https://docs.hoi4factory.app)).
 
 ### Windows
 
@@ -185,22 +191,24 @@ The source workflow starts with fixed seeds `757254001619850`, `629907966167866`
 - [Contributing](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/codex/portrait-pipeline/CONTRIBUTING.md)
 - [Third-party model terms](THIRD_PARTY_LICENSES.md)
 
-## More HOI4 Factory tools
+## HOI4 Factory tools
 
-<table>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-script-extender">HOI4 Script Extender</a></b><br>
-      Lets mods react to battles, close borders and change the ground with ordinary script. Windows, open beta 1.20.3.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/hoopsmc/hoi4-blender-tools">HOI4 Blender Tools</a></b><br>
-      Open, edit, check and export the game's models and animations in Blender.
-    </td>
-  </tr>
-</table>
+| Tool | What it does | How to get it |
+| --- | --- | --- |
+| [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
+| [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) | Gives a coding agent HOI4 skills, specialist agents and an offline wiki. | Desktop or browser Setup |
+| [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) | Checks scripts and previews focus trees, maps and interfaces. | Desktop Setup |
+| [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) | Makes icons, flags and event art in game formats. | Desktop Setup |
+| [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) | Turns reference photos into painted leader portraits. | Desktop Setup with ComfyUI or RunPod |
+| [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) | Imports, checks and exports models and animations. | Desktop Setup’s 3D workflow or separate add-on |
+| [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) | Lets an agent playtest a mod in the running game. | Desktop Setup on Windows and macOS. Separate Linux reader |
+| [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) | Lets scripts react to battles and change terrain. | Separate Windows install |
+| [HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator) | Explores faster simulation for playtests. | Experimental, no release yet |
+| [ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) | Answers questions about Chaos Redux and Factory tools in Discord. | Separate Discord bot |
+
+<p align="center">
+  <a href="https://docs.hoi4factory.app/comfyui-hoi4-portraits/"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Open the comfyui-hoi4-portraits documentation"></a>
+</p>
 
 ## License and trademark
 
