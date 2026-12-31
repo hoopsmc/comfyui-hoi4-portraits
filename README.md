@@ -5,7 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
+  <a href="https://docs.hoi4factory.app/comfyui-hoi4-portraits/"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
 
 <p align="center">
@@ -15,17 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
-  <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff5e5b?logo=ko-fi&logoColor=white"></a>
   <a href="https://github.com/hoopsmc/comfyui-hoi4-portraits/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <a href="#fastest-start">Install locally or on RunPod</a> ·
-  <a href="https://hoi4factory.app/wiki/tools/portraits">Choose a workflow</a> ·
-  <a href="#portrait-results">Results</a> ·
-  <a href="#hoi4-factory-tools">Compare tools</a>
 </p>
 
 <p align="center">
@@ -61,10 +55,6 @@ Each comparison shows the original portrait, the restored portrait, and the fina
 </p>
 
 See the [complete before-and-after gallery](docs/drive-gallery.md) for all of the image examples.
-
-<p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
-</p>
 
 ## Four workflows
 
@@ -231,6 +221,8 @@ The source workflow starts with fixed seeds `757254001619850`, `629907966167866`
 
 ## HOI4 Factory tools
 
+The wiki has a guide to [this tool](https://hoi4factory.app/wiki/tools/portraits) and to [all the others](https://hoi4factory.app/wiki/tools).
+
 | Tool | What it does | How to get it |
 | --- | --- | --- |
 | [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
@@ -243,10 +235,6 @@ The source workflow starts with fixed seeds `757254001619850`, `629907966167866`
 | [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) | Lets scripts react to battles and change terrain. | [Downloads and supported platforms](https://github.com/hoopsmc/hoi4-script-extender/releases/latest) |
 | [HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator) | Explores faster simulation for playtests. | Experimental, no release yet |
 | [ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) | Answers questions about Chaos Redux and Factory tools in Discord. | Separate Discord bot |
-
-<p align="center">
-  <a href="https://docs.hoi4factory.app/comfyui-hoi4-portraits/"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Open the comfyui-hoi4-portraits documentation"></a>
-</p>
 
 ## License and trademark
 
