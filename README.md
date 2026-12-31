@@ -47,10 +47,6 @@ Each comparison shows the original portrait, the restored portrait, and the fina
 </p>
 
 <p align="center">
-  <a href="docs/assets/showcase/eamon-de-valera-before-after.png"><img src="docs/assets/showcase/eamon-de-valera-before-after.png" alt="Éamon de Valera source, restored, and HOI4 portrait"></a>
-</p>
-
-<p align="center">
   <a href="docs/assets/showcase/sean-lemass-before-after.png"><img src="docs/assets/showcase/sean-lemass-before-after.png" alt="Seán Lemass source, restored, and HOI4 portrait"></a>
 </p>
 
