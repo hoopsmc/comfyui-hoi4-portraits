@@ -99,6 +99,10 @@ Accept the FLUX.2 Klein 9B agreement first (see below), then let the wizard dete
 
 ### RunPod
 
+<p align="center">
+  <a href="https://hoi4factory.app/wiki/tools/portraits-install#runpod-and-comfy-cloud"><img src="https://hoi4factory.app/img/workshop/tool-pages/card-runpod.png" width="100%" alt="RunPod runs the portrait workflow on a rented graphics card: a photo becomes a portrait"></a>
+</p>
+
 > **Starting on RunPod? Sign up with Google through my [referral link](https://runpod.io/?ref=9t44ghaf) (email sign-ups do not count). Once you add $10 you get a bonus: $5 in Europe, $5 to $500 elsewhere.**
 
 **With the ready template, no commands.** Deploy the public template [HOI4 Portraits ComfyUI](https://console.runpod.io/deploy?template=b9ubvqo5do&ref=9t44ghaf). It starts RunPod's own ComfyUI image and installs these workflows on launch. It uses no volume, so nothing is kept and nothing bills after you remove the Pod.
